@@ -2,7 +2,7 @@ import csv
 import re
 import os
 
-INPUT_FILE    = "dataset1.csv"
+INPUT_FILE    = "dataset.csv"
 TEENCODE_FILE = "teencode.csv"
 OUTPUT_FILE   = "dataset_cleaned.csv"
 MIN_LENGTH    = 10
